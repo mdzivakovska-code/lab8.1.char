@@ -1,0 +1,5 @@
+﻿  lab8.1.char.cpp
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(15,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(38,22): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(49,26): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  lab8.1.char.vcxproj -> C:\Users\DELL\source\repos\lab8.1.char\x64\Debug\lab8.1.char.exe

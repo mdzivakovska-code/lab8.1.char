@@ -1,0 +1,11 @@
+﻿  UnitTest1.cpp
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(15,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(38,22): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\DELL\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(49,26): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\DELL\source\repos\lab8.1.char\x64\Debug\UnitTest1.dll
